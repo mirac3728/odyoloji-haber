@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odyoloji Haber Portalı</title>
+    <meta name="description" content="Odyoloji ve işitme sağlığı alanındaki güncel haberler, gelişmeler ve akademik makaleler.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-ear-listen logo-icon"></i>
+                <h1>Odyo<span>Haber</span></h1>
+            </div>
+            <div class="nav-controls">
+                <span class="last-updated" id="last-updated">Son Güncelleme: Bekleniyor...</span>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Tema Değiştir">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="page-header">
+            <h2>İşitme Sağlığı ve Odyoloji Dünyasından Gelişmeler</h2>
+            <p>Güvenilir kaynaklardan derlenen en güncel haberler, araştırmalar ve makaleler.</p>
+        </header>
+
+        <div class="tabs-container">
+            <button class="tab-btn active" data-target="turkish-news">
+                <i class="fa-solid fa-flag-tr"></i> Türkçe Haberler
+            </button>
+            <button class="tab-btn" data-target="global-news">
+                <i class="fa-solid fa-globe"></i> Uluslararası Haberler (Global)
+            </button>
+        </div>
+
+        <section id="turkish-news" class="news-section active">
+            <div class="section-header">
+                <h3>Türkiye'den ve Türkçe Kaynaklardan Haberler</h3>
+                <span class="source-badge">Google News & TOİAD</span>
+            </div>
+            <div class="news-grid" id="tr-news-grid">
+                <!-- Skeleton Loaders -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </section>
+
+        <section id="global-news" class="news-section">
+            <div class="section-header">
+                <h3>Uluslararası Seçkin Kaynaklardan</h3>
+                <span class="source-badge">HearingTracker & AudiologyOnline</span>
+            </div>
+            <div class="news-grid" id="global-news-grid">
+                <!-- Skeleton Loaders -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 OdyoHaber. Otomatik güncellenen haber toplayıcı.</p>
+        </div>
+    </footer>
+
+    <script src="app.js?v=12"></script>
+</body>
+</html>

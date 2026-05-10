@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head><title>Test</title></head>
+<body>
+<script>
+    async function run() {
+        try {
+            const url = 'https://dergipark.org.tr/tr/pub/toiad/rss';
+            const r = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`);
+            document.body.innerHTML = "rss2json Status: " + r.status;
+            const json = await r.json();
+            console.log(json);
+            document.body.innerHTML += "<br>Message: " + (json.message || "OK");
+        } catch(e) {
+            document.body.innerHTML = "rss2json Error: " + e.message;
+        }
+    }
+    run();
+</script>
+</body>
+</html>
